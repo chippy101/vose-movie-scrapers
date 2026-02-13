@@ -17,7 +17,7 @@ python-dateutil==2.9.0        # Date utilities
 requests==2.31.0              # HTTP client for TMDB API
 
 # ========== CORS & Security ==========
-python-multipart==0.0.20      # Form data parsing
+python-multipart==0.0.22      # Form data parsing
 slowapi==0.1.9                # Rate limiting middleware
 
 # ========== For scrapers integration ==========
